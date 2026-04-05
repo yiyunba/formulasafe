@@ -1,0 +1,5 @@
+{
+  "name": "Infant Formula Safety Checker",
+  "description": "A professional tool to check for official infant formula recalls using real-time Google Search grounding. Enter product details to verify safety against global and local regulatory databases.",
+  "requestFramePermissions": []
+}
